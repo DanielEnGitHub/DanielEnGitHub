@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Daniel</h1>
 <h3 align="center">A passionate web developer from Guatemala.</h3>
+<a align="center" href="https://codepen.io/DanielGG1](https://daniel-gallina.vercel.app/" target="blank">My portfolio</a>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
